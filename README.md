@@ -5,11 +5,13 @@
 A screenshot and screen recording app for the Mac. Capture an area, a window or the whole screen,
 mark it up, cover private details, copy text and tables out of it, record video or a GIF, and find
 every capture again in a searchable Library. Everything happens on your Mac; nothing is uploaded.
+Once a day Snapfinch asks this page whether there is a new version. You can switch that off.
 
 **[Download Snapfinch](https://github.com/beemer2015/Snapfinch-releases/releases/latest/download/Snapfinch.zip)**
-(about 6.7 MB, version 1.11.3) ·
+(about 7 MB, version 1.12.0) ·
 [What's new](https://github.com/beemer2015/Snapfinch-releases/releases/latest) ·
-[Updating from an older version](#updating)
+[Older versions](https://github.com/beemer2015/Snapfinch-releases/releases) ·
+[Updating](#updating)
 
 ![The Snapfinch editor](editor.png)
 
@@ -28,7 +30,7 @@ every capture again in a searchable Library. Everything happens on your Mac; not
 ## The first time you open it
 
 Snapfinch is not sold through the App Store and is not registered with Apple, so macOS stops it the
-first time. This is expected, and you do it once for each version you install:
+first time. This is expected, and you do it once for each copy that you download yourself:
 
 1. Double-click **Snapfinch**. macOS says it could not verify the app. Click **Done**.
 2. Open **System Settings → Privacy & Security** and scroll down to the Security section.
@@ -83,7 +85,34 @@ and put the screenshot on a background.
 
 ## Updating
 
-Snapfinch does not update itself. Your captures and settings stay when you replace the app.
+From version 1.12 on, Snapfinch updates itself. Once a day it asks this page for a new version, and
+when there is one, a small panel tells you what is new. Click **Update**: Snapfinch downloads it,
+checks that it is genuine, and opens again as the new version. Your captures and settings stay. If
+you are in the middle of something, it asks before it restarts. Click **Later**, and it asks again
+the next day.
+
+![The panel that announces a new version](update.png)
+
+After each update, macOS wants you to allow Screen Recording once more, because it takes the new
+version for a different app. A window called **This is Snapfinch…** comes up and helps you:
+
+1. Click **Allow…** next to Screen Recording.
+2. Switch **Snapfinch** on in the list that opens.
+3. If macOS offers **Quit & Reopen**, click it. Otherwise click **Quit and Reopen** in Snapfinch's
+   window.
+
+If Snapfinch still cannot see the screen although its switch is on, take it out of that list with
+the **−** button, add it again with **+**, and reopen Snapfinch. If you had allowed Accessibility,
+renew that in the same window.
+
+To look for a new version yourself, choose **Check for Updates…** from Snapfinch's icon in the menu
+bar. To switch the daily check off, open **Settings → Backup and Updates**. When it asks, GitHub
+sees the internet address of your connection, as every website does, and nothing else about you or
+your captures.
+
+### From 1.11.3 or older
+
+These versions cannot update themselves, so replace Snapfinch by hand one last time:
 
 1. Quit Snapfinch: click its icon in the menu bar and choose **Quit Snapfinch**. Closing the window
    is not enough, because Snapfinch keeps running in the menu bar.
@@ -91,21 +120,9 @@ Snapfinch does not update itself. Your captures and settings stay when you repla
    download the newest `Snapfinch.zip` from this page and unpack it as described under
    [Install](#install). Do not open the new **Snapfinch** in Downloads: drag it into
    **Applications** first and choose **Replace**.
-3. Open Snapfinch from Applications. macOS stops each new version once, so go through
-   **Open Anyway** again, as described [above](#the-first-time-you-open-it).
-4. Give it Screen Recording access again; its **Set up Snapfinch** window comes up to remind you.
-   macOS takes each new version for a different app, so the old permission no longer counts, even if
-   its switch is still on:
-   - Open **System Settings → Privacy & Security → Screen & System Audio Recording**.
-   - In the first list, click **Snapfinch**, then the **−** button below that list.
-   - Click **+** below the same list, choose Snapfinch in Applications, and check that its switch is
-     on.
-   - If macOS offers **Quit & Reopen**, click it. Otherwise quit Snapfinch and open it again.
-
-If you had allowed Accessibility as well, renew that too. Remove Snapfinch from the **Accessibility**
-list in Privacy & Security; from macOS 27.3 on the list is called **System & App Protection
-Override**. Then click Snapfinch's icon in the menu bar, choose **Welcome and Permissions**, click
-**Allow…** next to Accessibility and follow what macOS shows.
+3. Open Snapfinch from Applications. macOS stops a version that you downloaded by hand once, so go
+   through **Open Anyway** again, as described [above](#the-first-time-you-open-it).
+4. Allow Screen Recording once more, with the three steps above.
 
 ## Uninstalling
 
