@@ -7,7 +7,7 @@ mark it up, cover private details, copy text and tables out of it, record video 
 every capture again in a searchable Library. Everything happens on your Mac; nothing is uploaded.
 
 **[Download Snapfinch](https://github.com/beemer2015/Snapfinch-releases/releases/latest/download/Snapfinch.zip)**
-(about 6.5 MB, version 1.11.0) ·
+(about 6.7 MB, version 1.11.3) ·
 [What's new](https://github.com/beemer2015/Snapfinch-releases/releases/latest) ·
 [Updating from an older version](#updating)
 
