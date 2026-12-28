@@ -8,7 +8,7 @@ every capture again in a searchable Library. Everything happens on your Mac; not
 Once a day Snapfinch asks this page whether there is a new version. You can switch that off.
 
 **[Download Snapfinch](https://github.com/beemer2015/Snapfinch-releases/releases/latest/download/Snapfinch.zip)**
-(about 7 MB, version 1.12.0) ·
+(about 7 MB, version 1.12.1) ·
 [What's new](https://github.com/beemer2015/Snapfinch-releases/releases/latest) ·
 [Older versions](https://github.com/beemer2015/Snapfinch-releases/releases) ·
 [Updating](#updating)
