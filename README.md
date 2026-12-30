@@ -8,7 +8,12 @@ every capture again in a searchable Library. Everything happens on your Mac; not
 Once a day Snapfinch asks this page whether there is a new version. You can switch that off.
 
 **[Download Snapfinch](https://github.com/beemer2015/Snapfinch-releases/releases/latest/download/Snapfinch.zip)**
-(about 7 MB, version 1.12.2) ·
+(a zip file, about 7 MB, version 1.12.3), or install it with [Homebrew](https://brew.sh):
+
+```bash
+brew install --cask beemer2015/tap/snapfinch
+```
+
 [What's new](https://github.com/beemer2015/Snapfinch-releases/releases/latest) ·
 [Older versions](https://github.com/beemer2015/Snapfinch-releases/releases) ·
 [Updating](#updating)
@@ -23,14 +28,29 @@ Once a day Snapfinch asks this page whether there is a new version. You can swit
 
 ## Install
 
-1. Open your **Downloads** folder. If you see `Snapfinch.zip` there, double-click it, and
+Choose one of the two ways. You get the same app, and later it updates itself.
+
+### With the zip file
+
+1. Click **[Download Snapfinch](https://github.com/beemer2015/Snapfinch-releases/releases/latest/download/Snapfinch.zip)**
+   and open your **Downloads** folder. If you see `Snapfinch.zip` there, double-click it, and
    **Snapfinch** appears beside it. Safari usually unpacks it for you.
 2. Drag **Snapfinch** into your **Applications** folder.
+
+### With Homebrew
+
+If you use [Homebrew](https://brew.sh), paste this line into Terminal. It puts Snapfinch into your
+**Applications** folder:
+
+```bash
+brew install --cask beemer2015/tap/snapfinch
+```
 
 ## The first time you open it
 
 Snapfinch is not sold through the App Store and is not registered with Apple, so macOS stops it the
-first time. This is expected, and you do it once for each copy that you download yourself:
+first time. This is expected, whichever way you installed it, and you do it once for each copy that
+you download yourself:
 
 1. Double-click **Snapfinch**. macOS says it could not verify the app. Click **Done**.
 2. Open **System Settings → Privacy & Security** and scroll down to the Security section.
@@ -67,9 +87,13 @@ After a capture a small card appears in the corner. Double-click it to open the 
 into another app, or leave it; the capture is in the Library either way.
 
 In the editor you can add arrows, shapes, text and numbered steps, blur or cover private details,
-and put the screenshot on a background.
+and put the screenshot on a background. Everything you add stays movable: drag it, or pull its
+handles, right after you drew it or a week later. Double-click a label or a numbered step to type
+something else.
 
-- **Copy Table**, new in 1.11: right-click a screenshot's card, or a screenshot in the Library, and
+- **Edit Text**: click a line in the screenshot and retype it in a matching font.
+- **Translate** puts the words of a screenshot into another language, right in the picture.
+- **Copy Table**: right-click a screenshot's card, or a screenshot in the Library, and
   choose Copy Table. It is copied with its rows and columns; look it over after you paste it. ⌃⇧⌘B
   captures just a table and opens it, so you can check it, correct a cell or save it as CSV.
 - **Select Text** (press `E`): drag across words in a screenshot to select them, then ⌘C.
@@ -85,11 +109,11 @@ and put the screenshot on a background.
 
 ## Updating
 
-From version 1.12 on, Snapfinch updates itself. Once a day it asks this page for a new version, and
-when there is one, a small panel tells you what is new. Click **Update**: Snapfinch downloads it,
-checks that it is genuine, and opens again as the new version. Your captures and settings stay. If
-you are in the middle of something, it asks before it restarts. Click **Later**, and it asks again
-the next day.
+From version 1.12 on, Snapfinch updates itself, whichever way you installed it. Once a day it asks
+this page for a new version, and when there is one, a small panel tells you what is new. Click
+**Update**: Snapfinch downloads it, checks that it is genuine, and opens again as the new version.
+Your captures and settings stay. If you are in the middle of something, it asks before it restarts.
+Click **Later**, and it asks again the next day.
 
 ![The panel that announces a new version](update.png)
 
@@ -105,6 +129,9 @@ If Snapfinch still cannot see the screen although its switch is on, take it out 
 the **−** button, add it again with **+**, and reopen Snapfinch. If you had allowed Accessibility,
 renew that in the same window.
 
+With Homebrew, `brew upgrade` brings a new version too. Quit Snapfinch before that. Afterwards macOS
+may stop it once more, as it did the first time, so clicking **Update** in Snapfinch is easier.
+
 To look for a new version yourself, choose **Check for Updates…** from Snapfinch's icon in the menu
 bar. To switch the daily check off, open **Settings → Backup and Updates**. When it asks, GitHub
 sees the internet address of your connection, as every website does, and nothing else about you or
@@ -118,15 +145,20 @@ These versions cannot update themselves, so replace Snapfinch by hand one last t
    is not enough, because Snapfinch keeps running in the menu bar.
 2. If an older `Snapfinch.zip` is still in your **Downloads** folder, move it to the Trash. Then
    download the newest `Snapfinch.zip` from this page and unpack it as described under
-   [Install](#install). Do not open the new **Snapfinch** in Downloads: drag it into
-   **Applications** first and choose **Replace**.
+   [With the zip file](#with-the-zip-file). Do not open the new **Snapfinch** in Downloads: drag it
+   into **Applications** first and choose **Replace**.
 3. Open Snapfinch from Applications. macOS stops a version that you downloaded by hand once, so go
    through **Open Anyway** again, as described [above](#the-first-time-you-open-it).
 4. Allow Screen Recording once more, with the three steps above.
 
 ## Uninstalling
 
-Quit Snapfinch from its menu bar icon and move it from Applications to the Trash.
+Quit Snapfinch from its menu bar icon and move it from Applications to the Trash. If you installed it
+with Homebrew, quit it and use this line instead:
+
+```bash
+brew uninstall --cask snapfinch
+```
 
 Your captures stay on your Mac. To remove them as well, choose **Go → Go to Folder…** in the Finder,
 enter `~/Library/Application Support`, and move the folder **Snapfinch** there to the Trash.
