@@ -8,7 +8,7 @@ every capture again in a searchable Library. Everything happens on your Mac; not
 Once a day Snapfinch asks this page whether there is a new version. You can switch that off.
 
 **[Download Snapfinch](https://github.com/beemer2015/Snapfinch-releases/releases/latest/download/Snapfinch.zip)**
-(a zip file, about 7 MB, version 1.12.3), or install it with [Homebrew](https://brew.sh):
+(a zip file, about 7 MB, version 1.12.4), or install it with [Homebrew](https://brew.sh):
 
 ```bash
 brew install --cask beemer2015/tap/snapfinch
@@ -93,6 +93,7 @@ something else.
 
 - **Edit Text**: click a line in the screenshot and retype it in a matching font.
 - **Translate** puts the words of a screenshot into another language, right in the picture.
+  *Show the Original*, in the same menu, takes it back.
 - **Copy Table**: right-click a screenshot's card, or a screenshot in the Library, and
   choose Copy Table. It is copied with its rows and columns; look it over after you paste it. ⌃⇧⌘B
   captures just a table and opens it, so you can check it, correct a cell or save it as CSV.
